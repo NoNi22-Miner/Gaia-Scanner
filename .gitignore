@@ -1,0 +1,8 @@
+# local env and secrets
+.env
+.env.*
+!.env.example
+*.pem
+
+# dependencies
+node_modules/
